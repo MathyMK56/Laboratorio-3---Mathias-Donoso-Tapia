@@ -1,0 +1,307 @@
+Thu Apr 16 08:08:59 PM UTC 2026: 
+ hashmap.c | 4 +++-
+ 1 file changed, 3 insertions(+), 1 deletion(-)
+Compilation failed
+In file included from test.c:5:
+hashmap.c: In function ‘createMap’:
+hashmap.c:48:19: error: ‘HasMap’ undeclared (first use in this function); did you mean ‘HashMap’?
+   48 |     HashMap *map=(HasMap*) malloc(sizeof(HasMap));
+      |                   ^~~~~~
+      |                   HashMap
+hashmap.c:48:19: note: each undeclared identifier is reported only once for each function it appears in
+hashmap.c:48:26: error: expected expression before ‘)’ token
+   48 |     HashMap *map=(HasMap*) malloc(sizeof(HasMap));
+      |                          ^
+hashmap.c:49:8: error: statement with no effect [-Werror=unused-value]
+   49 |     map->buckets
+      |     ~~~^~~~~~~~~
+hashmap.c:49:17: error: expected ‘;’ before ‘return’
+   49 |     map->buckets
+      |                 ^
+      |                 ;
+   50 | 
+   51 |     return map;
+      |     ~~~~~~       
+hashmap.c:52:1: error: control reaches end of non-void function [-Werror=return-type]
+   52 | }
+      | ^
+cc1: all warnings being treated as errors
+385c939
+Thu Apr 16 08:15:16 PM UTC 2026: 
+ hashmap.c | 8 +++++++-
+ 1 file changed, 7 insertions(+), 1 deletion(-)
+Compilation failed
+In file included from test.c:5:
+hashmap.c: In function ‘createMap’:
+hashmap.c:48:19: error: ‘HasMap’ undeclared (first use in this function); did you mean ‘HashMap’?
+   48 |     HashMap *map=(HasMap*) malloc(sizeof(HasMap));
+      |                   ^~~~~~
+      |                   HashMap
+hashmap.c:48:19: note: each undeclared identifier is reported only once for each function it appears in
+hashmap.c:48:26: error: expected expression before ‘)’ token
+   48 |     HashMap *map=(HasMap*) malloc(sizeof(HasMap));
+      |                          ^
+hashmap.c:50:28: error: left-hand operand of comma expression has no effect [-Werror=unused-value]
+   50 |     for(long i=0;i<capacity,i++){
+      |                            ^
+hashmap.c:50:32: error: expected ‘;’ before ‘)’ token
+   50 |     for(long i=0;i<capacity,i++){
+      |                                ^
+      |                                ;
+hashmap.c:52:5: error: expected expression before ‘}’ token
+   52 |     }
+      |     ^
+cc1: all warnings being treated as errors
+907fa3b
+Thu Apr 16 08:15:28 PM UTC 2026: 
+ hashmap.c | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+Compilation failed
+In file included from test.c:5:
+hashmap.c: In function ‘createMap’:
+hashmap.c:48:19: error: ‘HasMap’ undeclared (first use in this function); did you mean ‘HashMap’?
+   48 |     HashMap *map=(HasMap*) malloc(sizeof(HasMap));
+      |                   ^~~~~~
+      |                   HashMap
+hashmap.c:48:19: note: each undeclared identifier is reported only once for each function it appears in
+hashmap.c:48:26: error: expected expression before ‘)’ token
+   48 |     HashMap *map=(HasMap*) malloc(sizeof(HasMap));
+      |                          ^
+hashmap.c:50:28: error: left-hand operand of comma expression has no effect [-Werror=unused-value]
+   50 |     for(long i=0;i<capacity,i++){
+      |                            ^
+hashmap.c:50:32: error: expected ‘;’ before ‘)’ token
+   50 |     for(long i=0;i<capacity,i++){
+      |                                ^
+      |                                ;
+cc1: all warnings being treated as errors
+4e537e7
+Thu Apr 16 08:15:52 PM UTC 2026: 
+ hashmap.c | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+Compilation failed
+In file included from test.c:5:
+hashmap.c: In function ‘createMap’:
+hashmap.c:48:19: error: ‘HasMap’ undeclared (first use in this function); did you mean ‘HashMap’?
+   48 |     HashMap *map=(HasMap*) malloc(sizeof(HasMap));
+      |                   ^~~~~~
+      |                   HashMap
+hashmap.c:48:19: note: each undeclared identifier is reported only once for each function it appears in
+hashmap.c:48:26: error: expected expression before ‘)’ token
+   48 |     HashMap *map=(HasMap*) malloc(sizeof(HasMap));
+      |                          ^
+f2d6e10
+Thu Apr 16 08:16:21 PM UTC 2026: 
+ hashmap.c | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+ tests:  1|6
+total_score: 5/60
+f0cc378
+Thu Apr 16 08:24:02 PM UTC 2026: 
+ hashmap.c | 6 ++++++
+ 1 file changed, 6 insertions(+)
+Compilation failed
+In file included from test.c:5:
+hashmap.c: In function ‘createMap’:
+hashmap.c:53:8: error: ‘buckets’ undeclared (first use in this function)
+   53 |     if(buckets==NULL){
+      |        ^~~~~~~
+hashmap.c:53:8: note: each undeclared identifier is reported only once for each function it appears in
+62f4f11
+Thu Apr 16 08:25:08 PM UTC 2026: 
+ hashmap.c | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+ tests:  1|6
+total_score: 5/60
+01b0dbf
+Thu Apr 16 08:27:53 PM UTC 2026: 
+ tests:  1|6
+total_score: 5/60
+bd44ad8
+Thu Apr 16 08:51:20 PM UTC 2026: 
+ hashmap.c | 1 +
+ 1 file changed, 1 insertion(+)
+Compilation failed
+In file included from test.c:5:
+hashmap.c: In function ‘createMap’:
+hashmap.c:58:12: error: pointer ‘map’ used after ‘free’ [-Werror=use-after-free]
+   58 |         map->buckets[i]=NULL;
+      |         ~~~^~~~~~~~~
+hashmap.c:57:9: note: call to ‘free’ here
+   57 |         free(map);
+      |         ^~~~~~~~~
+cc1: all warnings being treated as errors
+0eead5b
+Thu Apr 16 08:51:53 PM UTC 2026: 
+ hashmap.c | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+ tests:  1|6
+total_score: 5/60
+6ba57ce
+Sat Apr 18 10:09:48 PM UTC 2026: 
+ tests:  1|6
+total_score: 5/60
+a6ee327
+Sat Apr 18 10:13:29 PM UTC 2026: 
+ hashmap.c | 8 ++++++++
+ 1 file changed, 8 insertions(+)
+Compilation failed
+In file included from test.c:5:
+hashmap.c: In function ‘insertMap’:
+hashmap.c:79:24: error: ‘indez’ undeclared (first use in this function); did you mean ‘index’?
+   79 |     while(map->buckets[indez]!=NULL){
+      |                        ^~~~~
+      |                        index
+hashmap.c:79:24: note: each undeclared identifier is reported only once for each function it appears in
+hashmap.c:78:10: error: unused variable ‘start’ [-Werror=unused-variable]
+   78 |     long start=index;
+      |          ^~~~~
+cc1: all warnings being treated as errors
+4cb9d12
+Sat Apr 18 10:13:44 PM UTC 2026: 
+ hashmap.c | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+Compilation failed
+In file included from test.c:5:
+hashmap.c: In function ‘insertMap’:
+hashmap.c:78:10: error: unused variable ‘start’ [-Werror=unused-variable]
+   78 |     long start=index;
+      |          ^~~~~
+cc1: all warnings being treated as errors
+96a9fd5
+Sat Apr 18 10:16:09 PM UTC 2026: 
+ hashmap.c | 6 ++++++
+ 1 file changed, 6 insertions(+)
+Compilation failed
+In file included from test.c:5:
+hashmap.c: In function ‘insertMap’:
+hashmap.c:90:10: error: ‘HashMap’ {aka ‘struct HashMap’} has no member named ‘curret’; did you mean ‘current’?
+   90 |     map->curret=index;
+      |          ^~~~~~
+      |          current
+59d8c3c
+Sat Apr 18 10:16:22 PM UTC 2026: 
+ hashmap.c | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+ tests:  5|4
+total_score: 20/60
+fa02692
+Sat Apr 18 10:19:53 PM UTC 2026: 
+ hashmap.c | 12 ++++++++++++
+ 1 file changed, 12 insertions(+)
+Compilation failed
+In file included from test.c:5:
+hashmap.c: In function ‘searchMap’:
+hashmap.c:104:24: error: ‘indez’ undeclared (first use in this function); did you mean ‘index’?
+  104 |     while(map->buckets[indez]!=NULL){
+      |                        ^~~~~
+      |                        index
+hashmap.c:104:24: note: each undeclared identifier is reported only once for each function it appears in
+hashmap.c:105:25: error: ‘indezx’ undeclared (first use in this function); did you mean ‘index’?
+  105 |         if(map->buckets[indezx]->key!=NULL&&is_equal(map->buckets[index]->key,key)){
+      |                         ^~~~~~
+      |                         index
+ae13ea8
+Sat Apr 18 10:20:07 PM UTC 2026: 
+ hashmap.c | 4 ++--
+ 1 file changed, 2 insertions(+), 2 deletions(-)
+ tests:  8|3
+total_score: 30/60
+4bc64e0
+Sat Apr 18 10:24:52 PM UTC 2026: 
+ hashmap.c | 5 +++++
+ 1 file changed, 5 insertions(+)
+ tests:  11|2
+total_score: 40/60
+01c8430
+Sat Apr 18 10:27:11 PM UTC 2026: 
+ hashmap.c | 6 ++++++
+ 1 file changed, 6 insertions(+)
+ tests:  13|2
+total_score: 40/60
+980226a
+Sat Apr 18 10:27:34 PM UTC 2026: 
+ tests:  13|2
+total_score: 40/60
+df6aad4
+Sat Apr 18 10:29:39 PM UTC 2026: 
+ hashmap.c | 7 ++++++-
+ 1 file changed, 6 insertions(+), 1 deletion(-)
+Compilation failed
+In file included from test.c:5:
+hashmap.c: In function ‘nextMap’:
+hashmap.c:149:47: error: subscripted value is neither array nor pointer nor vector
+  149 |         if(map->buckets[i]!=NULL&&map->current[i]->key!=NULL){
+      |                                               ^
+hashmap.c:151:35: error: expected ‘;’ before ‘}’ token
+  151 |             return map->buckets[i]
+      |                                   ^
+      |                                   ;
+  152 |         }
+      |         ~                          
+86bed2a
+Sat Apr 18 10:29:54 PM UTC 2026: 
+ hashmap.c | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+Compilation failed
+In file included from test.c:5:
+hashmap.c: In function ‘nextMap’:
+hashmap.c:149:47: error: subscripted value is neither array nor pointer nor vector
+  149 |         if(map->buckets[i]!=NULL&&map->current[i]->key!=NULL){
+      |                                               ^
+57e586e
+Sat Apr 18 10:30:08 PM UTC 2026: 
+ hashmap.c | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+ tests:  13|2
+total_score: 40/60
+8e03338
+Sat Apr 18 10:31:08 PM UTC 2026: 
+ hashmap.c | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+ tests:  16|1
+total_score: 50/60
+2e17078
+Sat Apr 18 10:33:22 PM UTC 2026: 
+ hashmap.c | 5 ++++-
+ 1 file changed, 4 insertions(+), 1 deletion(-)
+Compilation failed
+In file included from test.c:5:
+hashmap.c: In function ‘enlarge’:
+hashmap.c:172:10: error: unused variable ‘old_capacity’ [-Werror=unused-variable]
+  172 |     long old_capacity=map->capacity;
+      |          ^~~~~~~~~~~~
+hashmap.c:171:12: error: unused variable ‘old_buckets’ [-Werror=unused-variable]
+  171 |     Pair **old_buckets=map->buckets;
+      |            ^~~~~~~~~~~
+cc1: all warnings being treated as errors
+981293d
+Sat Apr 18 10:33:46 PM UTC 2026: 
+Compilation failed
+In file included from test.c:5:
+hashmap.c: In function ‘enlarge’:
+hashmap.c:172:10: error: unused variable ‘old_capacity’ [-Werror=unused-variable]
+  172 |     long old_capacity=map->capacity;
+      |          ^~~~~~~~~~~~
+hashmap.c:171:13: error: unused variable ‘old_buckets’ [-Werror=unused-variable]
+  171 |     Pair ** old_buckets=map->buckets;
+      |             ^~~~~~~~~~~
+cc1: all warnings being treated as errors
+179a4c8
+Sat Apr 18 10:36:48 PM UTC 2026: 
+ hashmap.c | 9 +++++++++
+ 1 file changed, 9 insertions(+)
+Compilation failed
+In file included from test.c:5:
+hashmap.c: In function ‘enlarge’:
+hashmap.c:179:50: error: ‘Pair’ has no member named ‘key6’; did you mean ‘key’?
+  179 |         if(old_buckets[i]!=NULL&&old_buckets[i]->key6!=NULL){
+      |                                                  ^~~~
+      |                                                  key
+4f0cd39
+Sat Apr 18 10:36:59 PM UTC 2026: 
+ hashmap.c | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+ tests:  17|0
+total_score: 60/60
+a851f5a
